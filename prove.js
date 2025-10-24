@@ -5,18 +5,12 @@ function sprawdz() {
 
     if (pass.length > 17) {
         for (let i = 0; i < pass.length; i++) {
-            if (parseInt(pass[i])) {
-                if (pass[i] === 'A' || pass[i] === 'B' || pass[i] === 'C' || pass[i] === 'D' || pass[i] === 'E' || pass[i] === 'F' || pass[i] === 'G' || pass[i] === 'H' || pass[i] === 'I' || pass[i] === 'J' || pass[i] === 'K' || pass[i] === 'L' || pass[i] === 'M' || pass[i] === 'N' || pass[i] === 'O' || pass[i] === 'P' || pass[i] === 'Q' || pass[i] === 'R' || pass[i] === 'S' || pass[i] === 'T' || pass[i] === 'U' || pass[i] === 'V' || pass[i] === 'W' || pass[i] === 'X' || pass[i] === 'Y' || pass[i] === 'Z') {
-                    if (pass[i] === '!' || pass[i] === '@' || pass[i] === '#' || pass[i] === '$' || pass[i] === '%' || pass[i] === '^' || pass[i] === '&' || pass[i] === '*' || pass[i] === '(' || pass[i] === ')' || pass[i] === '-' || pass[i] === '+') {
+            if (parseInt(pass[i]) && pass[i] === 'A' || pass[i] === 'B' || pass[i] === 'C' || pass[i] === 'D' || pass[i] === 'E' || pass[i] === 'F' || pass[i] === 'G' || pass[i] === 'H' || pass[i] === 'I' || pass[i] === 'J' || pass[i] === 'K' || pass[i] === 'L' || pass[i] === 'M' || pass[i] === 'N' || pass[i] === 'O' || pass[i] === 'P' || pass[i] === 'Q' || pass[i] === 'R' || pass[i] === 'S' || pass[i] === 'T' || pass[i] === 'U' || pass[i] === 'V' || pass[i] === 'W' || pass[i] === 'X' || pass[i] === 'Y' || pass[i] === 'Z'
+          && pass[i] === '!' || pass[i] === '@' || pass[i] === '#' || pass[i] === '$' || pass[i] === '%' || pass[i] === '^' || pass[i] === '&' || pass[i] === '*' || pass[i] === '(' || pass[i] === ')' || pass[i] === '-' || pass[i] === '+') {
                         wynik = 'bardzo dobre';
                     }
-                    wynik = 'bardzo dobre';
                 }
-                wynik = 'bardzo dobre';
-            }
-            wynik = 'bardzo dobre';
-        }
-    } else if (pass.length >= 10 && pass.length <= 17) {
+            } else if (pass.length >= 10 && pass.length <= 17) {
         for (let i = 0; i < pass.length; i++) {
             if (parseInt(pass[i])) {
                 wynik = 'dobre';
@@ -32,3 +26,4 @@ function sprawdz() {
 
 let b = document.getElementById('button1');
 b.addEventListener('click', sprawdz);
+
